@@ -41,6 +41,8 @@ As of the current stabilized baseline, the backend is strongest in the outage an
 
 Dependencies are declared in [requirements.txt](requirements.txt).
 
+Configuration reference: [docs/env.md](docs/env.md).
+
 ## Active Runtime Surface
 
 The app entrypoint is [app/main.py](app/main.py).
